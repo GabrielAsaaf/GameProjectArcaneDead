@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- sobrescreve o net8.0 do Directory.Build.props: WindowsForms exige o TFM -windows -->
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <AssemblyName>ArcaneDead.Grafico</AssemblyName>
+    <RootNamespace>ArcaneDead.Grafico</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ArcaneDead\ArcaneDead.csproj" />
+    <Content Include="..\ArcaneDead\assets\gui\**\*.png">
+      <Link>assets\gui\%(RecursiveDir)%(Filename)%(Extension)</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,17 @@
+<Project>
+
+  <!--
+    Propriedades comuns a todos os projetos da solução.
+    Cada .csproj pode sobrescrever qualquer uma delas (este arquivo é importado antes).
+    ArcaneDead.Grafico sobrescreve TargetFramework para net8.0-windows.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>12.0</LangVersion>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+  </PropertyGroup>
+
+</Project>

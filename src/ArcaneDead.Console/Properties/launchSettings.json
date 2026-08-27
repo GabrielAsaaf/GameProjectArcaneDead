@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "Arcane Dead — Console": {
+      "commandName": "Project",
+      "workingDirectory": "$(MSBuildProjectDirectory)\\..\\.."
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Nucleo do jogo: regras, entidades e motor. Nao tem I/O nem entry point.
+    Todo front-end (console, WindowsForms, web) referencia este projeto.
+  -->
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <AssemblyName>ArcaneDead</AssemblyName>
+    <RootNamespace>ArcaneDead</RootNamespace>
+  </PropertyGroup>
+
+</Project>

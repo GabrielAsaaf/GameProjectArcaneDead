@@ -1,0 +1,11 @@
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\bin\Release\net8.0\ArcaneDead.deps.json
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\bin\Release\net8.0\ArcaneDead.dll
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\bin\Release\net8.0\ArcaneDead.pdb
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\obj\Release\net8.0\ArcaneDead.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\obj\Release\net8.0\ArcaneDead.AssemblyInfoInputs.cache
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\obj\Release\net8.0\ArcaneDead.AssemblyInfo.cs
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\obj\Release\net8.0\ArcaneDead.csproj.CoreCompileInputs.cache
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\obj\Release\net8.0\ArcaneDead.dll
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\obj\Release\net8.0\refint\ArcaneDead.dll
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\obj\Release\net8.0\ArcaneDead.pdb
+C:\Users\Asaaf\Downloads\ArcaneDead-pronto-para-github\src\ArcaneDead\obj\Release\net8.0\ref\ArcaneDead.dll

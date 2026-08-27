@@ -1,0 +1,158 @@
+namespace ArcaneDead.Game;
+
+public static class BalanceamentoJogo
+{
+    public const int VidaIgnis = 112;
+    public const int ManaIgnis = 100;
+    public const int ForcaIgnis = 13;
+    public const int DefesaIgnis = 5;
+    public const int VelocidadeIgnis = 8;
+    public const double CriticoIgnis = 0.14;
+    public const double EsquivaIgnis = 0.05;
+    public const int RegeneracaoManaIgnis = 6;
+    public const int IntensidadeChama = 5;
+    public const int BonusDesesperoIgnis = 3;
+    public const int DanoBolaFogo = 22;
+    public const int ManaBolaFogo = 18;
+    public const int RecargaBolaFogo = 1;
+    public const double ChanceQueimadura = 0.45;
+    public const int DuracaoQueimadura = 2;
+    public const int DanoMeteoro = 38;
+    public const int ManaMeteoro = 34;
+    public const int RecargaMeteoro = 3;
+
+    public const int VidaNivor = 135;
+    public const int ManaNivor = 105;
+    public const int ForcaNivor = 10;
+    public const int DefesaNivor = 10;
+    public const int VelocidadeNivor = 6;
+    public const double CriticoNivor = 0.10;
+    public const double EsquivaNivor = 0.08;
+    public const int RegeneracaoManaNivor = 7;
+    public const int EspessuraGelo = 4;
+    public const int DivisorBonusDefesaNivor = 3;
+    public const int DanoEstilhaco = 18;
+    public const int ManaEstilhaco = 16;
+    public const int RecargaEstilhaco = 1;
+    public const double ChanceAtordoamento = 0.30;
+    public const int DuracaoAtordoamento = 1;
+    public const int DanoNevasca = 30;
+    public const int ManaNevasca = 30;
+    public const int RecargaNevasca = 3;
+
+    public const int VidaMortis = 102;
+    public const int ManaMortis = 125;
+    public const int ForcaMortis = 11;
+    public const int DefesaMortis = 4;
+    public const int VelocidadeMortis = 10;
+    public const double CriticoMortis = 0.16;
+    public const double EsquivaMortis = 0.11;
+    public const int RegeneracaoManaMortis = 8;
+    public const int CargaNecrotica = 6;
+    public const int BonusAlvoEnvenenado = 4;
+    public const int DanoOrbeSombrio = 20;
+    public const int ManaOrbeSombrio = 17;
+    public const int RecargaOrbeSombrio = 1;
+    public const double ChanceVeneno = 0.50;
+    public const int DuracaoVeneno = 3;
+    public const int DanoColheitaAlmas = 31;
+    public const int ManaColheitaAlmas = 31;
+    public const int RecargaColheitaAlmas = 3;
+
+    public const int VidaMortoVivo = 58;
+    public const int ForcaMortoVivo = 9;
+    public const int DefesaMortoVivo = 2;
+    public const int VelocidadeMortoVivo = 4;
+    public const double CriticoMortoVivo = 0.06;
+    public const double EsquivaMortoVivo = 0.02;
+    public const int ExperienciaMortoVivo = 55;
+    public const int FomeMortoVivo = 3;
+    public const double VidaBaixaMortoVivo = 0.30;
+    public const double ChanceDefesaMortoVivo = 0.55;
+    public const double ChanceEspecialMortoVivo = 0.25;
+    public const int DanoMordida = 10;
+
+    public const int VidaCorredor = 70;
+    public const int ForcaCorredor = 11;
+    public const int DefesaCorredor = 3;
+    public const int VelocidadeCorredor = 12;
+    public const double CriticoCorredor = 0.10;
+    public const double EsquivaCorredor = 0.14;
+    public const int ExperienciaCorredor = 75;
+    public const int ImpulsoCorredor = 4;
+    public const int BonusVelocidadeCorredor = 2;
+    public const double VidaBaixaCorredor = 0.25;
+    public const double ChanceDefesaCorredor = 0.35;
+    public const double ChanceEspecialCorredor = 0.45;
+    public const int DanoInvestida = 5;
+
+    public const int VidaNecromante = 95;
+    public const int ForcaNecromante = 14;
+    public const int DefesaNecromante = 6;
+    public const int VelocidadeNecromante = 7;
+    public const double CriticoNecromante = 0.12;
+    public const double EsquivaNecromante = 0.06;
+    public const int ExperienciaNecromante = 105;
+    public const int PoderMaldicao = 6;
+    public const int BonusPorEstadoMaldicao = 2;
+    public const double VidaBaixaNecromante = 0.34;
+    public const double ChanceEspecialNecromante = 0.40;
+    public const int DanoMaldicao = 12;
+    public const int DanoVenenoNecromante = 5;
+    public const int DuracaoVenenoNecromante = 3;
+
+    public const int VidaChefe = 260;
+    public const int ForcaChefe = 19;
+    public const int DefesaChefe = 10;
+    public const int VelocidadeChefe = 9;
+    public const double CriticoChefe = 0.15;
+    public const double EsquivaChefe = 0.05;
+    public const int ExperienciaChefe = 260;
+    public const int FocoChefe = 2;
+    public const double LimiteFaseDois = 0.70;
+    public const double LimiteFaseTres = 0.35;
+    public const int CuraFaseTres = 45;
+    public const double EspecialFaseUm = 0.30;
+    public const double EspecialFaseDois = 0.52;
+    public const double EspecialFaseTres = 0.72;
+    public const double DefesaFaseDois = 0.18;
+    public const int DanoExplosao = 18;
+    public const double ChanceAtordoarChefe = 0.20;
+    public const int DanoTempestade = 16;
+    public const int DanoVenenoChefe = 3;
+    public const int DuracaoVenenoChefe = 2;
+    public const int DanoColapso = 4;
+    public const int DanoExplosaoCoracao = 3;
+
+    public const int CuraPocaoVida = 35;
+    public const int ManaPocaoMana = 40;
+    public const int DanoBombaArcana = 30;
+    public const int DivisorDanoPeriodico = 4;
+    public const int DanoPeriodicoMinimo = 2;
+    public const double ChanceItemInimigo = 0.30;
+    public const double ChancePocaoVida = 0.50;
+    public const int ExperienciaBau = 45;
+
+    public const int NivelMaximo = 30;
+    public const int ExperienciaBaseNivel = 80;
+    public const int CrescimentoQuadraticoNivel = 40;
+    public const int VidaPorNivel = 12;
+    public const int ForcaPorNivel = 2;
+    public const int DefesaPorNivel = 1;
+    public const int ManaPorNivel = 8;
+    public const int DanoBaseAtaqueMago = 8;
+    public const int DanoBaseAtaqueInimigo = 5;
+
+    public const double VidaAprendiz = 0.65;
+    public const double DanoAprendiz = 0.55;
+    public const double VidaMagoDificuldade = 1.00;
+    public const double DanoMagoDificuldade = 1.00;
+    public const double VidaArquimago = 1.28;
+    public const double DanoArquimago = 1.22;
+
+    public const int PontosPorInimigo = 700;
+    public const int PontosPorDano = 8;
+    public const int PenalidadePorDanoRecebido = 3;
+    public const int BonusVitoria = 5_000;
+    public const int DivisorFragmentos = 500;
+}

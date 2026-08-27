@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ArcaneDead.Console/1.0.0": {
+        "dependencies": {
+          "ArcaneDead": "1.0.0"
+        },
+        "runtime": {
+          "ArcaneDead.Console.dll": {}
+        }
+      },
+      "ArcaneDead/1.0.0": {
+        "runtime": {
+          "ArcaneDead.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ArcaneDead.Console/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ArcaneDead/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "WoOAC5ht5yQ=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Asaaf\\Downloads\\ArcaneDead-pronto-para-github\\src\\ArcaneDead\\ArcaneDead.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Asaaf\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.22\\microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Asaaf\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.22\\microsoft.windowsdesktop.app.ref.8.0.22.nupkg.sha512",
+    "C:\\Users\\Asaaf\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.22\\microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,21 @@
+{
+  "NomeJogador": "Andarilho",
+  "Partidas": 1,
+  "Vitorias": 0,
+  "FragmentosArcanos": 4,
+  "UltimoResultado": {
+    "NomeJogador": "Andarilho",
+    "NomeMago": "Ignis",
+    "NomeMapa": "Cemit\u00E9rio Torcido",
+    "Dificuldade": 2,
+    "InimigosDerrotados": 2,
+    "DanoTotalCausado": 153,
+    "DanoTotalRecebido": 159,
+    "MaiorGolpe": 52,
+    "Rodadas": 4,
+    "TempoTotal": "00:01:48.2481626",
+    "Pontuacao": 2147,
+    "Resultado": 2,
+    "Vitoria": false
+  }
+}
